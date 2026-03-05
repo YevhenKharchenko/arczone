@@ -28,7 +28,6 @@
 
   @include media(desktop) {
     margin-bottom: 72px;
-    max-width: 360px;
   }
 }
 
@@ -54,9 +53,11 @@
 .gallery-slide {
   width: 100%;
   max-width: 343px;
+  box-shadow: 12px 12px 36px 0 rgba(66, 52, 52, 0.3);
+  border-radius: 24px;
 
   @include media(desktop) {
-    max-width: 416px;
+    max-width: 304px;
   }
 }
 
