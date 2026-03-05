@@ -26,11 +26,10 @@
 }
 
 .cookie-banner-text {
-  font-family: 'Baloo 2', sans-serif;
+  font-family: 'Poppins', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.4;
-  text-align: center;
   color: #513902;
   margin-bottom: 20px;
 
@@ -60,15 +59,14 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #fdd20d;
+  background: #41fd0d;
   padding: 16px 32px;
-  border-radius: 12px;
-  font-family: 'Baloo 2', sans-serif;
-  font-weight: 700;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
   font-size: 16px;
   line-height: 1.4;
-  letter-spacing: 0.02em;
-  color: #131313;
+  color: #0f2034;
   width: 100%;
   max-width: 343px;
   transition: background 0.3s ease-in-out;
@@ -76,7 +74,7 @@
   &:hover,
   &:focus,
   &:active {
-    background: #eec300;
+    background: #3cda11;
   }
 
   @include media(desktop) {
@@ -89,14 +87,13 @@
   align-items: center;
   justify-content: center;
   padding: 15px 31px;
-  border: 1px solid #0b1820;
-  border-radius: 12px;
-  font-family: 'Baloo 2', sans-serif;
-  font-weight: 700;
+  border: 1px solid #414141;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
   font-size: 16px;
   line-height: 1.4;
-  letter-spacing: 0.02em;
-  color: #0b1820;
+  color: #414141;
   width: 100%;
   max-width: 343px;
   transition:
@@ -106,7 +103,7 @@
   &:hover,
   &:focus,
   &:active {
-    background: #0b1820;
+    background: #414141;
     color: #fff;
   }
 

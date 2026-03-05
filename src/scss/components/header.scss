@@ -1,5 +1,6 @@
 .header {
-  background: #272d4d;
+  box-shadow: 0 12px 20px 0 rgba(66, 52, 52, 0.3);
+  background: #da7423;
   padding: 6px 0;
   position: fixed;
   width: 100%;
@@ -46,13 +47,12 @@
 
 .nav-list-link {
   padding: 6px 12px;
-  font-family: 'Baloo 2', sans-serif;
-  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
   font-size: 16px;
   line-height: 1.4;
-  letter-spacing: 0.02em;
   text-align: center;
-  color: #e1e1e1;
+  color: #fdc;
   display: flex;
   justify-content: center;
   align-items: center;
